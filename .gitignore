@@ -1,0 +1,23 @@
+# Flutter / Android build artifacts
+android_app/build/
+android_app/.dart_tool/
+android_app/android/.gradle/
+android_app/android/local.properties
+android_app/android/key.properties
+*.apk
+*.aab
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Native build output
+native_engine/build/
+*.so
+*.o
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml

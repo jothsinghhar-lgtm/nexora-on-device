@@ -1,0 +1,71 @@
+{
+  "model": "nexora_tiny_bigram_cpu_exp",
+  "status": "completed",
+  "epochs": 15,
+  "initial_loss": 5.0156,
+  "final_loss": 1.6466,
+  "elapsed_seconds": 0.272,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.0156
+    },
+    {
+      "epoch": 2,
+      "loss": 4.1427
+    },
+    {
+      "epoch": 3,
+      "loss": 3.5787
+    },
+    {
+      "epoch": 4,
+      "loss": 3.1575
+    },
+    {
+      "epoch": 5,
+      "loss": 2.8404
+    },
+    {
+      "epoch": 6,
+      "loss": 2.5938
+    },
+    {
+      "epoch": 7,
+      "loss": 2.3967
+    },
+    {
+      "epoch": 8,
+      "loss": 2.2358
+    },
+    {
+      "epoch": 9,
+      "loss": 2.102
+    },
+    {
+      "epoch": 10,
+      "loss": 1.9894
+    },
+    {
+      "epoch": 11,
+      "loss": 1.8942
+    },
+    {
+      "epoch": 12,
+      "loss": 1.8142
+    },
+    {
+      "epoch": 13,
+      "loss": 1.7474
+    },
+    {
+      "epoch": 14,
+      "loss": 1.6921
+    },
+    {
+      "epoch": 15,
+      "loss": 1.6466
+    }
+  ],
+  "note": "Real CPU verification run only; not a 1T Transformer."
+}

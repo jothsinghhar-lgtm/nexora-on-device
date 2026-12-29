@@ -1,0 +1,33 @@
+{
+  "name": "nexora-1t-moe-blueprint",
+  "status": "blueprint_not_trained",
+  "warning": "Architectural target specification only. Not trained weights.",
+  "architecture": {
+    "type": "sparse_mixture_of_experts_transformer",
+    "target_total_parameters": "1T (1,000,000,000,000)",
+    "active_parameters_per_token": "~40B-64B (top-2 of 128 routed experts + 2 shared experts)",
+    "vocab_size": 131072,
+    "d_model": 12288,
+    "n_layers": 96,
+    "n_heads": 96,
+    "kv_heads_gqa": 12,
+    "ffn_type": "swiglu_moe",
+    "norm": "rmsnorm",
+    "positional_encoding": "rope_with_yarn_scaling",
+    "max_seq_len": 131072,
+    "attention": "grouped_query_attention_with_flash_kv_cache"
+  },
+  "languages": [
+    "en", "hi", "pa", "ja", "zh", "ko", "de", "fr", "es", "ar", "ru", "pt"
+  ],
+  "scripts": [
+    "Latin", "Devanagari", "Gurmukhi", "Kanji", "Hiragana", "Katakana", "Hangul", "Arabic", "Cyrillic"
+  ],
+  "scaling_stages": [
+    "Stage 0: Tiny Exp (~1M params, local verification)",
+    "Stage 1: NEXORA-150M (tokenizer & multilingual stability)",
+    "Stage 2: NEXORA-1.5B (on-device Mini candidate)",
+    "Stage 3: NEXORA-7B (on-device Advanced/Reasoning/Coding candidate)",
+    "Stage 4: NEXORA-MoE-1T (distributed multi-node training cluster)"
+  ]
+}
